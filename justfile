@@ -30,6 +30,7 @@ doctor-helpers:
 test:
     pwsh -NoProfile -File tests/bootstrap.tests.ps1
     pwsh -NoProfile -File tests/yue.tests.ps1
+    pwsh -NoProfile -File tests/basalt.tests.ps1
 
 source tool:
     pwsh -NoProfile -File scripts/tools.ps1 -Operation source -Tool '{{tool}}'
@@ -54,6 +55,12 @@ repos:
 
 serve:
     pwsh -NoProfile -File scripts/tool-service.ps1 -Operation serve
+
+basalt:
+    pwsh -NoProfile -File tools/basalt/serve.ps1
+
+test-basalt:
+    pwsh -NoProfile -File tools/basalt/smoke.ps1
 
 test-service:
     uv run --frozen --project services/tool-service --python 3.11 -m pytest services/tool-service/tests -q

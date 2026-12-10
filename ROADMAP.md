@@ -138,6 +138,15 @@ Moved to [optional manual installations](docs/optional-manual-installations.md) 
 
 - [x] Review and locally test WavePrompt 1.2.3 on RTX 5070 Ti; verify an offline stereo 48 kHz/24-bit loop (2026-10-20). Retain the local installation and generated work as an optional manual tool.
 
+## Basalt
+
+- [x] Research official Windows/Blackwell support and select a 16 GB-compatible Gemma 4 12B starter pack.
+- [x] Declare a checksum-pinned Windows release, frozen Python/portable CUDA environment, immutable model artifacts, shared storage and `llm` profile (included by `full`).
+- [x] Implement rerunnable install, resumable model acquisition, relative launch configuration, status and doctor validation; preserve user work and changed release files.
+- [x] Add isolated relocation/incomplete-state tests and [operator documentation](docs/tools/basalt.md).
+- [x] Validate live server health, model discovery and API generation on the workstation; stop the test server and retain local evidence (2026-12-10).
+- [ ] Validate a fresh Windows reconstruction.
+
 ## llama.cpp and local model management
 
 - [ ] Plan a local llama.cpp installation: review official Windows/CUDA support, choose a version and binary/build approach, and identify dependencies and disk requirements.

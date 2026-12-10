@@ -2,6 +2,18 @@
   "version": 1,
   "packages": [
     {
+      "name": "vcredist-x64",
+      "version": null,
+      "id": "Microsoft.VCRedist.2015+.x64",
+      "scope": "machine",
+      "command": "powershell",
+      "arguments": [
+        "-NoProfile",
+        "-Command",
+        "$r = Get-ItemProperty 'HKLM:\\SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64' -ErrorAction SilentlyContinue; if ($r.Installed -eq 1 -and [version]$r.Version.TrimStart('v') -ge [version]'14.44') { Write-Output ('VC++ x64 runtime ' + $r.Version); exit 0 }; exit 1"
+      ]
+    },
+    {
       "name": "git",
       "version": null,
       "id": "Git.Git",

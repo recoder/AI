@@ -1,5 +1,16 @@
 version: 1
 models:
+  basalt:
+    source: huggingface
+    download_transport: http
+    chunk_bytes: 67108864
+    repo: jesdga/Gemma-4-Basalt
+    revision: aec7c37c4ed2c0066d56d8597aa064f0114c81e6
+    path: models/llm/basalt
+    files:
+      - name: Gemma-4-12B-it-F8.basalt
+        size: 14386134288
+        sha256: d6d9f4bcf403670d2de631fb151ddc48d4d4dc3308c34c98248938675188d2b8
   minimax-music3:
     source: huggingface
     download_transport: http

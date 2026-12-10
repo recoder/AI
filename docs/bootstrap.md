@@ -31,6 +31,8 @@ just doctor core
 
 Omit `core` to use the manifest's default `music` profile, which includes YuE2 and its pinned models. `bootstrap.ps1 -WhatIf` and `just plan <profile>` avoid mutation.
 
+For local LLM inference use `just bootstrap llm`, `just doctor llm`, then `just basalt`. This profile installs the pinned Basalt Windows release, its isolated Python/CUDA runtime and a shared Gemma 4 12B starter pack. `full` includes `music`, `service` and `llm`; allow space and download time for all selected models. See [Basalt](tools/basalt.md).
+
 ## Configuration
 
 `config/workspace.yaml` defines the workspace root and derived directories. Its default root is the repository directory, independent of the current working directory and drive letter. Set `AI_WORKSPACE_ROOT` to select another workspace for the current process:

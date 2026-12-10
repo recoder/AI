@@ -11,7 +11,12 @@ profiles:
     tools: [yue, ace-step, minimax-music3]
     models: [yue, ace-step, minimax-music3]
   full:
-    includes: [music, service]
+    includes: [music, service, llm]
+  llm:
+    includes: [core]
+    packages: [vcredist-x64]
+    tools: [basalt]
+    models: [basalt]
   service:
     includes: [core]
     tools: [tool-service]
